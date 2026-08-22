@@ -30,9 +30,6 @@
 - [📊 DASHBOARD_FNAF](#-dashboard_fnaf)
 - [🗃️ Banco de dados (SRC)](#️-banco-de-dados-src)
 - [🌐 Site](#-site_hospedagem_dashboard)
-- [Como usar](#-como-usar)
-- [Tecnologias](#-tecnologias)
-- [Aviso legal](#-aviso-legal)
 
 <br>
 
