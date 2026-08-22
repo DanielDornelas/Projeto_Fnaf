@@ -96,7 +96,7 @@ Contém o material visual do painel construído em **Power BI**: gráfico de ene
 *(adicione aqui o print do seu dashboard, ex: `DASHBOARD_FNAF/preview.png`)*
 
 ```markdown
-![Preview do Dashboard](DASHBOARD_FNAF/preview.png)
+![Preview do Dashboard](DASHBOARD_FNAF/VISAO1.png)
 ```
 
 </div>
@@ -145,7 +145,6 @@ Site estático (HTML + CSS + JS puro) tematizado como um sistema de vigilância,
 - 🔋 HUD fixo no topo com contador de "noite" e barra de energia que reage ao scroll
 - 📱 Totalmente responsivo para celular
 
-**Publicado em:** `https://SEU-LINK-AQUI.netlify.app` *(atualize após o deploy)*
 
 <br>
 
